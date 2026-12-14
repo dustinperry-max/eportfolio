@@ -1,177 +1,273 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dustin Perry</title>
-  <link rel="stylesheet" href="styles.css">
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-  </style>
-  <script src="https://kit.fontawesome.com/3b7776a18e.js" crossorigin="anonymous">
-  </script>
-</head>
-<body>
-  <section id="landing-page">
-    <nav>
-      <figure>
-        <img id="personal-logo" src="./assets/dp-logo.svg" alt="">
-      </figure>
-      <ul class="nav__link--list">
-        <li class="nav__link">
-          <a href="#" class="
-          nav__link--anchor
-          link__hover-effect
-          link__hover-effect--black
-          ">About</a>
-        </li>
-        <li class="nav__link">
-          <a href="#" class="
-          nav__link--anchor
-          link__hover-effect
-          link__hover-effect--black
-          ">Projects</a>
-        </li>
-        <li class="nav__link">
-          <a href="#" class="
-          nav__link--anchor
-          link__hover-effect
-          link__hover-effect--black
-          ">Contact</a>
-        </li>
-        <li class="nav__link">
-          <a href="#" class="
-          nav__link--anchor
-          link__hover-effect
-          link__hover-effect--black
-          "><i class="fa-solid fa-circle-half-stroke"></i>
-        </li>
-      </ul>  
-    </nav>
-    <header class="header">
-      <div class="header__content">
-        <h1 class="title">Hey</h1>
-        <h1 class="title title--secondary">I'm Dustin.</h1>
-        <p class="header__para">I'm a <span class="orange">Frontend Software Engineer</span> with a strong passion for building web applications with great user experiences.
-        <br>  
-        Here's a bit more <span class="orange"><b>about me.</b></span></p>
-        <div class="social__list">
-          <a href="https://www.linkedin.com/in/dustin-perry-70617996/" target="_blank" class="social__link click">
-            <i class="fa-brands fa-square-linkedin"></i>
-          </a>
-          <a href="https://github.com/dustinperry-max" target="_blank" class="social__link click">
-            <i class="fa-brands fa-square-github"></i>
-          </a>
-          <a href="./assets/dp-resume.PDF" target="_blank" class="social__link click">
-            <i class="fa-regular fa-file"></i>
-          </a>
-        </div>
-      </div>
-    </header>
-    <button class="mail__btn click">
-      <i class="fa-regular fa-envelope"></i>
-    </button>
-    <a href="#projects" class="scroll">
-      <div class="scroll__icon click"></div>
-    </a>
-  </section>
-  <section id="projects">
-    <div class="container">
-      <div class="row">
-        <h1 class="section__title">
-          Here are some of my <span class="orange">projects.</span>
-        </h1>
-        <ul class="project__list">
-          <li class="project">
-            <div class="project__wrapper">
-              <img src="./assets/library.png" class="project__img" alt="">
-              <div class="project__wrapper--bg"></div>
-              <div class="project__description">
-                <h3 class="project__description--title">
-                  Library Project
-                </h3>
-                <h4 class="project__description--sub-title">
-                  HTML, CSS
-                </h4>
-                <p class="project__description--para">
-                  A mock library page displaying multiple images, clickable links, and buttons. 
-                </p>
-                <div class="project__description--links">
-                  <a href="https://github.com/dustinperry-max" target="_blank" class="project__description--link">
-                    <i class="fa-brands fa-square-github"></i>
-                  </a>
-                  <a href="https://dustinperry-max.github.io/fes-library/" target="_blank" class="project__description--link">
-                    <i class="fas fa-link"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dustin Perry</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+    </style>
+    <script
+      src="https://kit.fontawesome.com/3b7776a18e.js"
+      crossorigin="anonymous"
+    ></script>
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "sViUKD-kKdYCf_vTA",
+      });
+   })();
+</script>
+  </head>
+  <body>
+    <section id="landing-page">
+      <nav>
+        <figure>
+          <img id="personal-logo" src="./assets/dp-logo.svg" alt="" />
+        </figure>
+        <ul class="nav__link--list">
+          <li class="nav__link">
+            <a
+              href="#"
+              class="nav__link--anchor link__hover-effect link__hover-effect--black"
+              >About</a
+            >
           </li>
-          <li class="project">
-            <div class="project__wrapper">
-              <img src="./assets/treact.png" class="project__img" alt="">
-              <div class="project__wrapper--bg"></div>
-              <div class="project__description">
-                <h3 class="project__description--title">
-                  Treact Template Page
-                </h3>
-                <h4 class="project__description--sub-title">
-                  HTML, CSS, JavaScript
-                </h4>
-                <p class="project__description--para">
-                  A mock website template page displaying multiple images, clickable links, a modal, and buttons.
-                </p>
-                <div class="project__description--links">
-                  <a href="https://github.com/dustinperry-max" target="_blank" class="project__description--link">
-                    <i class="fa-brands fa-square-github"></i>
-                  </a>
-                  <a href="https://dustinperry-max.github.io/Treact/" target="_blank" class="project__description--link">
-                    <i class="fas fa-link"></i>
-                  </a>
-                </div>
-              </div>
-            </div>
+          <li class="nav__link">
+            <a
+              href="#"
+              class="nav__link--anchor link__hover-effect link__hover-effect--black"
+              >Projects</a
+            >
+          </li>
+          <li class="nav__link">
+            <a
+              href="#"
+              class="nav__link--anchor link__hover-effect link__hover-effect--black"
+              >Contact</a
+            >
+          </li>
+          <li class="nav__link">
+            <a
+              href="#"
+              class="nav__link--anchor link__hover-effect link__hover-effect--black"
+              ><i class="fa-solid fa-circle-half-stroke"></i
+            ></a>
           </li>
         </ul>
-      </div>
-    </div>
-  </section>
-  <footer>
-    <div class="container">
-      <div class="row footer__row">
-        <figure>
-          <img class= "footer__logo--img" src="./assets/dp-logo.svg" alt="personal-logo">
-        </figure>
-        <div class="footer__social--list">
-          <a href="https://github.com/dustinperry-max" target="_blank" class="
-          footer__social--link
-          liver__hover-effect
-          liver__hover-effect--white
-          ">Github
-          </a>
-          <a href="https://www.linkedin.com/in/dustin-perry-70617996/" target="_blank" class="
-          footer__social--link
-          liver__hover-effect
-          liver__hover-effect--white
-          ">LinkedIn
-          </a>
-          <a href="https://github.com/dustinperry-max" class="
-          footer__social--link
-          liver__hover-effect
-          liver__hover-effect--white
-          ">Contact
-          </a>
-          <a href="./assets/dp-resume.PDF" target="_blank" class="
-          footer__social--link
-          liver__hover-effect
-          liver__hover-effect--white
-          ">Resume
-          </a>
+      </nav>
+      <header class="header">
+        <div class="header__content">
+          <h1 class="title">Hey</h1>
+          <h1 class="title title--secondary">I'm Dustin.</h1>
+          <p class="header__para">
+            I'm a <span class="orange">Frontend Software Engineer</span> with a
+            strong passion for building web applications with great user
+            experiences.
+            <br />
+            Here's a bit more <span class="orange"><b>about me.</b></span>
+          </p>
+          <div class="social__list">
+            <a
+              href="https://www.linkedin.com/in/dustin-perry-70617996/"
+              target="_blank"
+              class="social__link click"
+            >
+              <i class="fa-brands fa-square-linkedin"></i>
+            </a>
+            <a
+              href="https://github.com/dustinperry-max"
+              target="_blank"
+              class="social__link click"
+            >
+              <i class="fa-brands fa-square-github"></i>
+            </a>
+            <a
+              href="./assets/dp-resume.PDF"
+              target="_blank"
+              class="social__link click"
+            >
+              <i class="fa-regular fa-file"></i>
+            </a>
+          </div>
         </div>
-        <class class="footer__copyright">Copyright © 2026 Dustin Perry</class>
+      </header>
+      <button class="mail__btn click">
+        <i class="fa-regular fa-envelope"></i>
+      </button>
+      <a href="#projects" class="scroll">
+        <div class="scroll__icon click"></div>
+      </a>
+      <div class="modal">
+        <div class="modal__half modal__about">
+          <h3 class="modal__title modal__title--about">Here's a bit about me.</h3>
+          <h4 class="modal__sub-title modal__sub-title--about">Frontend Software Engineer</h4>
+          <p class="modal__para">Detail-oriented <span class="orange"><b>frontend software engineer</b></span> passionate about crafting <span class="orange"><b>responsive, user-centric web applications.</b></span>
+          <br>
+          Drawing on prior experience in the banking and finance sector, I apply a <span class="orange"><b>disciplined, high-precision approach</b></span> to software architecture, ensuring accuracy, reliability, and polish across every project.</p>
+          <div class="modal__languages">
+            <figure class="modal__language">
+              <img class="modal__language--img" src="./assets/html-logo.png" alt="">
+              <span class="language__name">HTML</span>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="./assets/css-logo.png" alt="">
+              <span class="language__name">CSS</span>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="./assets/js-logo.png" alt="">
+              <span class="language__name">JavaScript</span>
+            </figure>
+          </div>
+        </div>
+        <div class="modal__half modal__contact">
+          <h3 class="modal__title modal__title__contact">
+            Let's have a chat!
+          </h3>
+          <h3 class="modal__sub-title modal__sub-title__contact">
+            I'm currently open to new opportunities. 
+          </h3>
+          <form id="contact__form" onsubmit="contact(event)">
+            <div class="form__item">
+              <label class="form__item--label">Name</label>
+              <input class="input" name="user_name" type="text" required></input>
+            </div>
+            <div class="form__item">
+              <label class="form__item--label">E-mail</label>
+              <input class="input" name="user_email" type="email" required></input>
+            </div>
+            <div class="form__item">
+              <label class="form__item--label">Message</label>
+              <textarea class="input" name="message" type="text" required></textarea>
+            </div>
+            <button id="contact__submit" class="form__submit">Send it my way</button>
+          </form>
+          <div class="modal__overlay modal__overlay--loading"><i class="fas fa-spinner"></i></div>
+          <div class="modal__overlay modal__overlay--success">
+          Thanks for the message! Looking forward to speaking to you soon. 
+        </div>
+        </div>    
+        <i class="fas fa-times modal__exit click"></i>    
       </div>
-    </div>
-  </footer>
+    </section>
+    <section id="projects">
+      <div class="container">
+        <div class="row">
+          <h1 class="section__title">
+            Here are some of my <span class="orange">projects.</span>
+          </h1>
+          <ul class="project__list">
+            <li class="project">
+              <div class="project__wrapper">
+                <img src="./assets/library.png" class="project__img" alt="" />
+                <div class="project__wrapper--bg"></div>
+                <div class="project__description">
+                  <h3 class="project__description--title">Library Project</h3>
+                  <h4 class="project__description--sub-title">HTML, CSS</h4>
+                  <p class="project__description--para">
+                    A mock library page displaying multiple images, clickable
+                    links, and buttons.
+                  </p>
+                  <div class="project__description--links">
+                    <a
+                      href="https://github.com/dustinperry-max"
+                      target="_blank"
+                      class="project__description--link"
+                    >
+                      <i class="fa-brands fa-square-github"></i>
+                    </a>
+                    <a
+                      href="https://dustinperry-max.github.io/fes-library/"
+                      target="_blank"
+                      class="project__description--link"
+                    >
+                      <i class="fas fa-link"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="project">
+              <div class="project__wrapper">
+                <img src="./assets/treact.png" class="project__img" alt="" />
+                <div class="project__wrapper--bg"></div>
+                <div class="project__description">
+                  <h3 class="project__description--title">
+                    Treact Template Page
+                  </h3>
+                  <h4 class="project__description--sub-title">
+                    HTML, CSS, JavaScript
+                  </h4>
+                  <p class="project__description--para">
+                    A mock website template page displaying multiple images,
+                    clickable links, a modal, and buttons.
+                  </p>
+                  <div class="project__description--links">
+                    <a
+                      href="https://github.com/dustinperry-max"
+                      target="_blank"
+                      class="project__description--link"
+                    >
+                      <i class="fa-brands fa-square-github"></i>
+                    </a>
+                    <a
+                      href="https://dustinperry-max.github.io/Treact/"
+                      target="_blank"
+                      class="project__description--link"
+                    >
+                      <i class="fas fa-link"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="container">
+        <div class="row footer__row">
+          <figure>
+            <img
+              class="footer__logo--img"
+              src="./assets/dp-logo.svg"
+              alt="personal-logo"
+            />
+          </figure>
+          <div class="footer__social--list">
+            <a
+              href="https://github.com/dustinperry-max"
+              target="_blank"
+              class="footer__social--link link__hover-effect link__hover-effect--white"
+              >Github
+            </a>
+            <a
+              href="https://www.linkedin.com/in/dustin-perry-70617996/"
+              target="_blank"
+              class="footer__social--link link__hover-effect link__hover-effect--white"
+              >LinkedIn
+            </a>
+            <a
+              href="https://github.com/dustinperry-max"
+              class="footer__social--link link__hover-effect link__hover-effect--white"
+              >Contact
+            </a>
+            <a
+              href="./assets/dp-resume.PDF"
+              target="_blank"
+              class="footer__social--link link__hover-effect link__hover-effect--white"
+              >Resume
+            </a>
+          </div>
+          <class class="footer__copyright">Copyright © 2026 Dustin Perry</class>
+        </div>
+      </div>
+    </footer>
     <script src="index.js"></script>
-</body>
+  </body>
 </html>
